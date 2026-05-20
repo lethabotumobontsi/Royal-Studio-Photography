@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Royal Studios - Feedback</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .main-section {
+      max-width: 700px;
+      background: var(--surface-card);
+      padding: 35px;
+      margin: 40px auto;
+      border-radius: 10px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .main-section h2 {
+      color: var(--white);
+      margin-bottom: 20px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 30px;
+    }
+    label {
+      margin-top: 15px;
+      font-weight: bold;
+      color: var(--text-main);
+    }
+    input, select, textarea {
+      padding: 12px;
+      margin-top: 6px;
+      background-color: var(--bg-dark);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 5px;
+      color: white;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--electric-blue);
+    }
+    button[type="submit"] {
+      margin-top: 25px;
+      padding: 12px;
+      background-color: var(--electric-blue);
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+    button[type="submit"]:hover {
+      background-color: #2563eb;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="logo">
+      <a href="index.html">
+        <img src="images/logo photo.jpg" alt="Royal Studios Logo" class="logo-img">
+        <span>Royal Studios</span>
+      </a>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Online Shop</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="photographers.html">Photographers</a>
+      <a class="active" href="feedback.html">Feedback</a>
+    </nav>
+  </header>
+
+  <main class="main-section">
+    
+    <h2>Rate Our Services</h2>
+    <form onsubmit="alert('Thank you for rating us!'); return false;">
+      <label for="rating-select">How would you rate your experience?</label>
+      <select id="rating-select" required>
+        <option value="" style="background: var(--surface-card)">Choose</option>
+        <option value="excellent" style="background: var(--surface-card)">Excellent</option>
+        <option value="good" style="background: var(--surface-card)">Good</option>
+        <option value="average" style="background: var(--surface-card)">Average</option>
+        <option value="poor" style="background: var(--surface-card)">Poor</option>
+        <option value="nyaa" style="background: var(--surface-card)">Nyaa bathong</option>
+      </select>
+
+      <label for="enjoy-text">What did you enjoy most?</label>
+      <textarea id="enjoy-text" rows="3" placeholder="Let us know..."></textarea>
+
+      <label for="improve-text">Any suggestions for improvement?</label>
+      <textarea id="improve-text" rows="3" placeholder="We value your input..."></textarea>
+
+      <button type="submit">Submit Rating</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-content">
+        <h3>Contact Us</h3>
+        <p>Email: bontsilethabo444@gmail.com</p>
+        <p>Phone: +267 77532222 / 71623823</p>
+        <p>Address: Francistown, Selepa</p>
+      </div>
+      <div class="footer-content">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Online Shop</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="photographers.html">Photographers</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+      </div>
+      <div class="footer-content">
+        <h3>Follow Us</h3>
+       <div class="social-icons">
+          <a href="https://facebook.com" target="_blank"><img src="images/Facebook logo.jpg" alt="Facebook" /></a>
+          <a href="https://twitter.com" target="_blank"><img src="images/Twitter.jpg" alt="Twitter" /></a>
+          <a href="https://www.instagram.com/" target="_blank"><img src="images/instagram.jpg" alt="Instagram" /></a>
+          <a href="https://linkedin.com/" target="_blank"><img src="images/LinkedIn Logo.jpg" alt="LinkedIn" /></a>
+        </div>
+      </div>
+    </div>
+    <div class="bottom-bar">
+      <p>@ 2026 Royal Studios. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

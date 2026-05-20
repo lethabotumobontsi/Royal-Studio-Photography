@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Royal Studios - Photographers</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      background: var(--surface-card);
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .container h2 {
+      color: var(--white);
+    }
+    .container p {
+      color: #cbd5e1;
+    }
+    .photographers-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+      margin: 30px 0;
+    }
+    .card {
+      background: #141b30;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      border-radius: 10px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    .card h3 {
+      margin: 10px 0 5px 0;
+      color: var(--white);
+    }
+    .card p {
+      color: #94a3b8;
+      font-size: 0.95rem;
+      margin-bottom: 12px;
+    }
+    .card img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      border: 3px solid var(--electric-blue);
+    }
+    .card a {
+      display: block;
+      margin: 5px auto;
+      color: var(--electric-blue);
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .card a:hover {
+      color: #2563eb;
+    }
+    .highlight-box {
+      background-color: rgba(58, 134, 255, 0.08);
+      border-left: 5px solid var(--electric-blue);
+      padding: 25px;
+      border-radius: 6px;
+      margin-top: 25px;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="logo">
+      <a href="index.html">
+        <img src="images/logo photo.jpg" alt="Royal Studios Logo" class="logo-img">
+        <span>Royal Studios</span>
+      </a>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Online Shop</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a class="active" href="photographers.html">Photographers</a>
+      <a href="feedback.html">Feedback</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="bio">
+      <h2>Meet ou team</h2>
+      <p style="margin-top: 8px;">Our team members are passionate about fashion and photography with over 5 years of experience. From bold street style to high class photo shoots, their creative eye ensures memorable captures.</p>
+    </section>
+
+    <div class="photographers-grid">
+      <div class="card">
+        <img src="images/states.jpg" alt="States Modiri">
+        <h3>States Modiri</h3>
+        <p>Editorial and High Fashion</p>
+        <a href="mailto:statesmodiri41@gmail.com">Contact Master</a>
+      </div>
+
+      <div class="card">
+        <img src="images/camera man.jpg" alt="Laone Kealeboga">
+        <h3>Thabang Kealeboga</h3>
+        <p>Events and Lifestyle Photography</p>
+        <a href="mailto:thabangkealeboga223@gmail.com">Contact Master</a>
+      </div>
+
+      <div class="card">
+        <img src="images/pamela.jpg" alt="Pabalelo Bafaneli">
+        <h3>Pamela Belinda Mawela</h3>
+        <p>Portrait and Studio Lighting</p>
+        <a href="mailto:mawelabelindapamela@gmail.com">Contact Master</a>
+      </div>
+    </div>
+
+    <div class="highlight-box" style="text-align: center;">
+      <h2 style="color: var(--electric-blue);">#LET US HELP YOU MAKE UNFORGETABLE MEMORIES</h2>
+      <p style="margin-top: 10px;">Photography is everything to us.It is a way of bringing food to the table, it is passion, it is our profession so we deliver what is above standard.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-content">
+        <h3>Contact Us</h3>
+        <p>Email: bontsilethabo444@gmail.com</p>
+        <p>Phone: +267 77532222 / 71623823</p>
+        <p>Address: Francistown, Selepa</p>
+      </div>
+      <div class="footer-content">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Online Shop</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="photographers.html">Photographers</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+      </div>
+      <div class="footer-content">
+        <h3>Follow Us</h3>
+       <div class="social-icons">
+          <a href="https://facebook.com" target="_blank"><img src="images/Facebook logo.jpg" alt="Facebook" /></a>
+          <a href="https://twitter.com" target="_blank"><img src="images/Twitter.jpg" alt="Twitter" /></a>
+          <a href="https://www.instagram.com/" target="_blank"><img src="images/instagram.jpg" alt="Instagram" /></a>
+          <a href="https://linkedin.com/" target="_blank"><img src="images/LinkedIn Logo.jpg" alt="LinkedIn" /></a>
+        </div>
+      </div>
+    </div>
+    <div class="bottom-bar">
+      <p>@ 2026 Royal Studios. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

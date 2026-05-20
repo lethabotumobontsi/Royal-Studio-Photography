@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Studios - Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .hero {
+      background: linear-gradient(135deg, #1c2541, #3a86ff);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+      border-radius: 10px;
+      margin-bottom: 30px;
+      box-shadow: var(--shadow);
+    }
+    .cta-button, .contact-btn {
+      background-color: var(--electric-blue);
+      color: white;
+      padding: 12px 24px;
+      border-radius: 6px;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 15px;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+    .cta-button:hover, .contact-btn:hover {
+      background-color: #2563eb;
+    }
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+    .main-section {
+      flex: 3;
+      min-width: 300px;
+    }
+    .sidebar {
+      flex: 1;
+      background-color: var(--surface-card);
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+      min-width: 260px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .section {
+      background-color: var(--surface-card);
+      padding: 25px;
+      margin-bottom: 25px;
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .highlight-box {
+      background-color: rgba(58, 134, 255, 0.08);
+      border-left: 5px solid var(--electric-blue);
+    }
+    .adverts img, .insurance img {
+      max-width: 100%;
+      height: auto;
+      margin-top: 12px;
+      border-radius: 6px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    h1, h2, h3 {
+      color: var(--white);
+    }
+    p {
+      color: #cbd5e1;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="logo">
+      <a href="index.html">
+        <img src="images/logo photo.jpg" alt="Royal Studios Logo" class="logo-img">
+        <span>Royal Studios</span>
+      </a>
+    </div>
+    <nav class="nav">
+      <a class="active" href="index.html">Home</a>
+      <a href="shop.html">Online Shop</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="photographers.html">Photographers</a>
+      <a href="feedback.html">Feedback</a>
+    </nav>
+  </header>
+
+  <div class="container" style="margin-top: 20px;">
+    <div class="hero" style="width: 100%;">
+      <h1>Welcome to Royal Studios</h1>
+      <p style="color: #e2e8f0; margin-top: 8px;">Capturing rare moments, one click at a time.</p>
+      <a href="services.html" class="cta-button">Explore our services</a>
+    </div>
+  </div>
+
+  <main class="container">
+    <aside class="sidebar">
+      <h2>Our Services</h2>
+      <p style="margin-top: 8px;">Stand a chance to be shocked by the talent and experience our photographers bring to the table.</p>
+      <a href="services.html" class="contact-btn">View Services</a>
+      
+      <section class="adverts" style="margin-top: 30px;">
+        <h3>Featured Ads</h3>
+        <ul style="list-style-type: none; padding-left: 0; margin-top: 10px;">
+          <li style="color: #cbd5e1;">Month end specials, hurry dont miss out!!!</li>
+          <img src="images/wedding dress ad.jpg" alt="specials">
+          <li style="margin-top:20px; color: #cbd5e1;">Cakes at affordable prices, exactly what you need for those parties. Produced by a fellow motswana.</li>
+          <img src="images/cake ad.jpg" alt="CAKES">
+        </ul>
+      </section>
+    </aside>
+
+    <section class="main-section">
+      <div class="section">
+
+    <h2>Capture Every Moment in Style</h2>
+
+    <p style="margin-top: 8px;">
+        A good picture is a fine peace of art so whether it is a stunning
+        fashion shot or a timeless memory, Royal Studios help you find
+        the perfect photographer to bring your vision to life.
+    </p>
+
+    <img src="images/hoepage photo.jpg"
+         alt="moments"
+         style="
+         width:100%;
+         max-height:300px;
+         object-fit:contain;
+         border-radius:6px;
+         margin-top:15px;
+         background:#de5a0e;
+    " />
+
+</div>
+
+      <div class="section">
+        <h2>Meet our talented and experienced lens Masters</h2>
+        <p style="margin-top: 8px;">Royal Studios works together with young talented photographers who specialize in everything from styled fashion shoots to lifestyle portraits and event coverage.</p>
+        <a href="photographers.html" class="contact-btn">Contact a Photographer</a>
+      </div>
+
+      <div class="section highlight-box">
+        <h2>Why We Love Photography</h2>
+        <p style="margin-top: 8px;">This isn't just a platform it is a place where brilliant ideas and dreams are brought to life. An environment where creativity meets professionalism, where photographers use camera lenses to tell a story, and where elegance is captured in every frame.</p>
+        <p style="margin-top: 12px;">This platform was brought to life to celebrate the beauty of photography in our culture. It gives opportunities to clients who need the perfect match. Every detail you see here is built from love and passion for the art.</p>
+      </div>
+    </section>
+
+    <aside class="sidebar">
+      <h3>What Do We Do?</h3>
+      <p style="margin-top: 8px;">We connect clients to trusted professionals in the regional photography industry.</p>
+      <section class="insurance" style="margin-top: 20px;">
+        <img src="images/now.jpg" alt="tutorials">
+        <ul style="margin-top:15px; color: #cbd5e1;">
+          <li>Video and Photo</li>
+          <li>Birthday photo Shoots</li>
+          <li>Wedding Photography</li>
+          <li>Graduation photos</li>
+        </ul>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-content">
+        <h3>Contact Us</h3>
+        <p>Email: bontsilethabo444@gmail.com</p>
+        <p>Phone: +267 77532222 / 71623823</p>
+        <p>Address: Francistown, Selepa</p>
+      </div>
+      <div class="footer-content">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Online Shop</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="photographers.html">Photographers</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+      </div>
+      <div class="footer-content">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="https://facebook.com" target="_blank"><img src="images/Facebook logo.jpg" alt="Facebook" /></a>
+          <a href="https://twitter.com" target="_blank"><img src="images/Twitter.jpg" alt="Twitter" /></a>
+          <a href="https://www.instagram.com/" target="_blank"><img src="images/instagram.jpg" alt="Instagram" /></a>
+          <a href="https://linkedin.com/" target="_blank"><img src="images/LinkedIn Logo.jpg" alt="LinkedIn" /></a>
+        </div>
+      </div>
+    </div>
+    <div class="bottom-bar">
+      <p>@ 2026 Royal Studios. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

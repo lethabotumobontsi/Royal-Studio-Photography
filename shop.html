@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Royal Studios - Camera Store</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .shop-section {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 30px;
+      background: var(--surface-card);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .shop-section h2 {
+      color: var(--white);
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      margin-top: 25px;
+    }
+    .product-card {
+      background: #141b30;
+      padding: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    .product-card h3 {
+      color: var(--white);
+      font-size: 1.1rem;
+      margin-top: 10px;
+    }
+    .product-card p {
+      color: var(--electric-blue);
+    }
+    .zoom-container {
+      overflow: hidden;
+      border-radius: 6px;
+      height: 160px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .zoom-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+    .add-to-cart {
+      background: var(--electric-blue);
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 15px;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+    .add-to-cart:hover {
+      background: #2563eb;
+    }
+    .cart-summary {
+      margin-top: 40px;
+      padding: 20px;
+      background: rgba(58, 134, 255, 0.1);
+      border-radius: 8px;
+      border: 1px solid rgba(58, 134, 255, 0.2);
+    }
+    .cart-summary h3 {
+      color: var(--white);
+    }
+    #cart-items {
+      color: #cbd5e1;
+    }
+  </style>
+</head>
+<body>
+  
+  <header class="site-header">
+    <div class="logo">
+      <a href="index.html">
+        <img src="images/logo photo.jpg" alt="Royal Studios Logo" class="logo-img">
+        <span>Royal Studios</span>
+      </a>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a class="active" href="shop.html">Online Shop</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="photographers.html">Photographers</a>
+      <a href="feedback.html">Feedback</a>
+    </nav>
+  </header>
+
+  <main class="shop-section">
+    <h2>Camera Store</h2>
+    <div class="product-grid">
+
+      <div class="product-card">
+        <div class="zoom-container">
+          <img src="images/drone camera.jpg" alt="R90 Drone" class="zoom-img">
+        </div>
+        <h3>R90 Drone</h3>
+        <p style="font-weight: bold; margin-top: 5px;">P8,979.00</p>
+        <button class="add-to-cart" data-name="R90 Drone" data-price="8979.00">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <div class="zoom-container">
+          <img src="images/lighting equipment.jpg" alt="lighting equipment" class="zoom-img">
+        </div>
+        <h3>lighting equipment</h3>
+        <p style="font-weight: bold; margin-top: 5px;">P5,999.00</p>
+        <button class="add-to-cart" data-name="lighting equipment" data-price="9999.00">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <div class="zoom-container">
+          <img src="images/DJI Osmo Pocket 3.jpg" alt="DJI Osmo Pocket 3" class="zoom-img">
+        </div>
+        <h3>DJI Osmo Pocket 3</h3>
+        <p style="font-weight: bold; margin-top: 5px;">P8,950.00</p>
+        <button class="add-to-cart" data-name="DJI Osmo Pocket 3" data-price="8950.00">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <div class="zoom-container">
+          <img src="images/sony camera.jpg" alt="Sony EOS90" class="zoom-img">
+        </div>
+        <h3>Sony EOS90</h3>
+        <p style="font-weight: bold; margin-top: 5px;">P6,999.00</p>
+        <button class="add-to-cart" data-name="Sony EOS90" data-price="6999.00">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <div class="zoom-container">
+          <img src="images/video camera.jpg" alt="Panasonic Lumix G95" class="zoom-img">
+        </div>
+        <h3>Panasonic Lumix G95</h3>
+        <p style="font-weight: bold; margin-top: 5px;">P4,850.00</p>
+        <button class="add-to-cart" data-name="Lumix G95" data-price="4850.00">Add to Cart</button>
+      </div>
+
+    </div>
+
+    <div class="cart-summary">
+      <h3>Your Cart Summary</h3>
+      <ul id="cart-items" style="list-style-type: none; padding: 10px 0;"></ul>
+      <p style="color: var(--white)"><strong>Total:</strong> P<span id="cart-total" style="color: var(--electric-blue)">0.00</span></p>
+    </div>
+  </main>
+
+  <script>
+    const cartItems = document.getElementById('cart-items');
+    const cartTotal = document.getElementById('cart-total');
+    let total = 0;
+
+    document.querySelectorAll('.add-to-cart').forEach(button => {
+      button.addEventListener('click', () => {
+        const name = button.getAttribute('data-name');
+        const price = parseFloat(button.getAttribute('data-price'));
+        total += price;
+
+        const li = document.createElement('li');
+        li.style.padding = "6px 0";
+        li.style.borderBottom = "1px solid rgba(255,255,255,0.05)";
+        li.textContent = `${name} - P${price.toLocaleString(undefined, {minimumFractionDigits: 2})}`;
+        cartItems.appendChild(li);
+        cartTotal.textContent = total.toLocaleString(undefined, {minimumFractionDigits: 2});
+      });
+    });
+
+    const zoomImages = document.querySelectorAll('.zoom-img');
+    zoomImages.forEach(img => {
+      img.addEventListener('mouseenter', () => {
+        img.style.transform = 'scale(1.08)';
+      });
+      img.addEventListener('mouseleave', () => {
+        img.style.transform = 'scale(1)';
+      });
+    });
+  </script>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-content">
+        <h3>Contact Us</h3>
+        <p>Email: bontsilethabo444@gmail.com</p>
+        <p>Phone: +267 77532222 / 71623823</p>
+        <p>Address: Francistown, Selepa</p>
+      </div>
+      <div class="footer-content">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Online Shop</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="photographers.html">Photographers</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+      </div>
+      <div class="footer-content">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="https://facebook.com" target="_blank"><img src="images/Facebook logo.jpg" alt="Facebook" /></a>
+          <a href="https://twitter.com" target="_blank"><img src="images/Twitter.jpg" alt="Twitter" /></a>
+          <a href="https://www.instagram.com/" target="_blank"><img src="images/instagram.jpg" alt="Instagram" /></a>
+          <a href="https://linkedin.com/" target="_blank"><img src="images/LinkedIn Logo.jpg" alt="LinkedIn" /></a>
+        </div>
+      </div>
+    </div>
+    <div class="bottom-bar">
+      <p>@ 2026 Royal Studios. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
